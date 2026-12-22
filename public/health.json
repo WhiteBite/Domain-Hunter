@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:38:02.225Z",
+  "generatedAt": "2026-12-22T11:10:39.096Z",
   "tlds": {
     "com": {
       "http": 404,
@@ -7,8 +7,8 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 107,
-      "ts": "2026-12-21T11:38:02.224Z"
+      "ms": 232,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "net": {
       "http": 404,
@@ -16,8 +16,8 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 68,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 212,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "cc": {
       "http": 404,
@@ -25,8 +25,8 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 99,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 261,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "tv": {
       "http": 400,
@@ -34,8 +34,8 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 95,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 259,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "dev": {
       "http": 404,
@@ -43,8 +43,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 174,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 186,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "app": {
       "http": 404,
@@ -52,8 +52,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 164,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 233,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "page": {
       "http": 404,
@@ -61,8 +61,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 151,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 130,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "new": {
       "http": 404,
@@ -70,8 +70,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 150,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 163,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "day": {
       "http": 404,
@@ -79,8 +79,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 78,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 101,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "how": {
       "http": 404,
@@ -88,8 +88,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 67,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 55,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "ing": {
       "http": 404,
@@ -98,7 +98,7 @@
       "directOk": true,
       "cfOk": null,
       "ms": 58,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "meme": {
       "http": 404,
@@ -106,8 +106,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 57,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 74,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "zip": {
       "http": 404,
@@ -115,26 +115,26 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 63,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 82,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "mov": {
-      "http": 429,
-      "cors": false,
-      "ok": false,
-      "directOk": false,
-      "cfOk": null,
-      "ms": 155,
-      "ts": "2026-12-21T11:38:02.225Z"
-    },
-    "foo": {
       "http": 404,
       "cors": true,
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 59,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 54,
+      "ts": "2026-12-22T11:10:39.095Z"
+    },
+    "foo": {
+      "http": 429,
+      "cors": false,
+      "ok": false,
+      "directOk": false,
+      "cfOk": null,
+      "ms": 136,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "dad": {
       "http": 429,
@@ -142,8 +142,8 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 136,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 137,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "phd": {
       "http": 429,
@@ -151,8 +151,8 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 133,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 150,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "prof": {
       "http": 429,
@@ -160,8 +160,8 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 134,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 155,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "esq": {
       "http": 429,
@@ -169,8 +169,8 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 137,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 135,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "nexus": {
       "http": 429,
@@ -178,8 +178,8 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 134,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 138,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "rsvp": {
       "http": 429,
@@ -187,8 +187,8 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 136,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 139,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "soy": {
       "http": 429,
@@ -196,8 +196,8 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 132,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 147,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "boo": {
       "http": 429,
@@ -205,8 +205,8 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 131,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 155,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "channel": {
       "http": 429,
@@ -214,8 +214,8 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 136,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 135,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "io": {
       "http": 404,
@@ -223,8 +223,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 211,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 452,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "ai": {
       "http": 404,
@@ -232,8 +232,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 212,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 426,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "me": {
       "http": 404,
@@ -241,8 +241,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 133,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 528,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "sh": {
       "http": 404,
@@ -250,8 +250,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 127,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 332,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "ac": {
       "http": 404,
@@ -259,8 +259,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 143,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 107,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "pro": {
       "http": 404,
@@ -268,8 +268,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 121,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 98,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "info": {
       "http": 404,
@@ -277,8 +277,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 105,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 86,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "live": {
       "http": 404,
@@ -286,8 +286,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 100,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 96,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "world": {
       "http": 404,
@@ -295,8 +295,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 104,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 83,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "email": {
       "http": 404,
@@ -304,8 +304,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 121,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 88,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "studio": {
       "http": 404,
@@ -313,8 +313,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 106,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 92,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "agency": {
       "http": 404,
@@ -322,8 +322,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 97,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 88,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "life": {
       "http": 404,
@@ -331,8 +331,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 106,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 90,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "digital": {
       "http": 404,
@@ -340,8 +340,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 104,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 97,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "guru": {
       "http": 404,
@@ -349,8 +349,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 117,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 89,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "ninja": {
       "http": 404,
@@ -358,8 +358,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 104,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 85,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "works": {
       "http": 404,
@@ -367,8 +367,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 105,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 101,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "today": {
       "http": 404,
@@ -376,8 +376,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 109,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 96,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "news": {
       "http": 404,
@@ -385,8 +385,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 103,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 101,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "media": {
       "http": 404,
@@ -394,8 +394,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 119,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 83,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "finance": {
       "http": 404,
@@ -403,8 +403,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 103,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 87,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "money": {
       "http": 404,
@@ -412,8 +412,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 98,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 89,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "fund": {
       "http": 404,
@@ -421,8 +421,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 115,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 84,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "estate": {
       "http": 404,
@@ -430,8 +430,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 101,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 87,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "engineering": {
       "http": 404,
@@ -439,8 +439,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 104,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 98,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "tools": {
       "http": 404,
@@ -448,8 +448,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 98,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 89,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "services": {
       "http": 404,
@@ -457,8 +457,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 103,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 87,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "support": {
       "http": 404,
@@ -466,8 +466,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 107,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 91,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "consulting": {
       "http": 404,
@@ -475,8 +475,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 104,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 84,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "business": {
       "http": 404,
@@ -484,8 +484,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 121,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 89,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "company": {
       "http": 404,
@@ -493,8 +493,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 106,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 88,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "group": {
       "http": 404,
@@ -502,8 +502,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 108,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 80,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "network": {
       "http": 404,
@@ -511,8 +511,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 102,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 92,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "systems": {
       "http": 404,
@@ -520,8 +520,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 114,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 83,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "technology": {
       "http": 404,
@@ -529,8 +529,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 104,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 86,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "solutions": {
       "http": 404,
@@ -538,8 +538,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 110,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 86,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "global": {
       "http": 404,
@@ -547,8 +547,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 121,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 81,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "community": {
       "http": 404,
@@ -556,8 +556,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 116,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 109,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "social": {
       "http": 404,
@@ -565,8 +565,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 103,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 307,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "expert": {
       "http": 404,
@@ -574,8 +574,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 120,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 87,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "academy": {
       "http": 404,
@@ -583,8 +583,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 117,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 91,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "education": {
       "http": 404,
@@ -592,8 +592,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 108,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 88,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "university": {
       "http": 404,
@@ -601,8 +601,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 104,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 83,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "design": {
       "http": 404,
@@ -610,8 +610,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 93,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 76,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "gallery": {
       "http": 404,
@@ -619,8 +619,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 105,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 92,
+      "ts": "2026-12-22T11:10:39.095Z"
     },
     "video": {
       "http": 404,
@@ -628,8 +628,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 99,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 87,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "events": {
       "http": 404,
@@ -637,8 +637,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 96,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 87,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "market": {
       "http": 404,
@@ -646,8 +646,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 101,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 85,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "pizza": {
       "http": 404,
@@ -655,8 +655,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 109,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 83,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "bar": {
       "http": 404,
@@ -664,8 +664,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 106,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 77,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "casino": {
       "http": 404,
@@ -673,8 +673,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 97,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 92,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "games": {
       "http": 404,
@@ -682,8 +682,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 121,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 88,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "dog": {
       "http": 404,
@@ -691,8 +691,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 101,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 86,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "cat": {
       "http": 404,
@@ -700,8 +700,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 95,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 87,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "wtf": {
       "http": 404,
@@ -709,8 +709,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 106,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 86,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "cool": {
       "http": 404,
@@ -718,8 +718,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 102,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 81,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "pink": {
       "http": 404,
@@ -727,8 +727,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 105,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 99,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "blue": {
       "http": 404,
@@ -736,8 +736,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 110,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 85,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "green": {
       "http": 404,
@@ -745,8 +745,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 103,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 88,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "gold": {
       "http": 404,
@@ -754,8 +754,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 116,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 89,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "fitness": {
       "http": 404,
@@ -764,7 +764,7 @@
       "directOk": true,
       "cfOk": null,
       "ms": 97,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "doctor": {
       "http": 404,
@@ -772,8 +772,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 120,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 89,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "taxi": {
       "http": 404,
@@ -781,8 +781,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 99,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 81,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "team": {
       "http": 404,
@@ -790,8 +790,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 111,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 91,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "tennis": {
       "http": 404,
@@ -799,8 +799,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 107,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 86,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "soccer": {
       "http": 404,
@@ -808,8 +808,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 123,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 85,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "xyz": {
       "http": 404,
@@ -817,8 +817,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 321,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 491,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "lol": {
       "http": 404,
@@ -826,8 +826,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 285,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 440,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "icu": {
       "http": 404,
@@ -835,8 +835,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 252,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 401,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "cyou": {
       "http": 404,
@@ -844,8 +844,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 238,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 397,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "bond": {
       "http": 404,
@@ -853,8 +853,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 80,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 111,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "sbs": {
       "http": 404,
@@ -862,8 +862,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 84,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 110,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "cfd": {
       "http": 404,
@@ -871,8 +871,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 87,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 108,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "art": {
       "http": 404,
@@ -880,8 +880,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 81,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 114,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "lat": {
       "http": 404,
@@ -889,8 +889,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 86,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 108,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "monster": {
       "http": 404,
@@ -898,8 +898,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 92,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 111,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "ooo": {
       "http": 404,
@@ -907,8 +907,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 84,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 108,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "quest": {
       "http": 404,
@@ -916,8 +916,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 85,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 115,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "cam": {
       "http": 404,
@@ -925,8 +925,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 81,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 110,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "help": {
       "http": 404,
@@ -934,8 +934,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 84,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 110,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "mom": {
       "http": 404,
@@ -943,8 +943,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 84,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 108,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "baby": {
       "http": 404,
@@ -952,8 +952,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 86,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 112,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "beauty": {
       "http": 404,
@@ -961,8 +961,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 81,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 109,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "best": {
       "http": 404,
@@ -970,8 +970,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 84,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 108,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "fans": {
       "http": 404,
@@ -979,8 +979,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 83,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 110,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "game": {
       "http": 404,
@@ -988,8 +988,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 82,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 111,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "hair": {
       "http": 404,
@@ -997,8 +997,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 82,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 111,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "homes": {
       "http": 404,
@@ -1006,8 +1006,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 86,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 110,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "inc": {
       "http": 404,
@@ -1015,8 +1015,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 85,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 112,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "pics": {
       "http": 404,
@@ -1024,8 +1024,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 84,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 112,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "rent": {
       "http": 404,
@@ -1033,8 +1033,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 95,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 108,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "skin": {
       "http": 404,
@@ -1042,8 +1042,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 107,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 108,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "tickets": {
       "http": 404,
@@ -1051,8 +1051,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 106,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 113,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "yachts": {
       "http": 404,
@@ -1060,8 +1060,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 102,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 113,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "college": {
       "http": 404,
@@ -1069,8 +1069,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 89,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 109,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "tech": {
       "http": 404,
@@ -1078,8 +1078,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 109,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 92,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "site": {
       "http": 404,
@@ -1087,8 +1087,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 106,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 99,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "online": {
       "http": 404,
@@ -1096,8 +1096,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 112,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 66,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "fun": {
       "http": 404,
@@ -1105,8 +1105,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 63,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 64,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "space": {
       "http": 404,
@@ -1114,8 +1114,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 57,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 30,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "store": {
       "http": 404,
@@ -1123,8 +1123,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 27,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 32,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "website": {
       "http": 404,
@@ -1132,8 +1132,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 24,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 68,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "press": {
       "http": 404,
@@ -1141,8 +1141,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 27,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 28,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "host": {
       "http": 404,
@@ -1150,8 +1150,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 31,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 25,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "uno": {
       "http": 404,
@@ -1159,8 +1159,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 28,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 30,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "pw": {
       "http": 404,
@@ -1168,8 +1168,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 24,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 28,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "cloud": {
       "http": 404,
@@ -1178,7 +1178,7 @@
       "directOk": true,
       "cfOk": null,
       "ms": 172,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "link": {
       "http": 404,
@@ -1186,8 +1186,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 162,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 157,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "top": {
       "http": 404,
@@ -1195,8 +1195,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 169,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 152,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "win": {
       "http": 404,
@@ -1204,8 +1204,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 155,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 157,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "bid": {
       "http": 404,
@@ -1213,8 +1213,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 52,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 63,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "loan": {
       "http": 404,
@@ -1223,7 +1223,7 @@
       "directOk": true,
       "cfOk": null,
       "ms": 22,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "men": {
       "http": 404,
@@ -1231,8 +1231,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 23,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 21,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "de": {
       "http": 404,
@@ -1240,8 +1240,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 500,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 561,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "co": {
       "http": 404,
@@ -1249,8 +1249,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 139,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 277,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "us": {
       "http": 404,
@@ -1258,8 +1258,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 700,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 329,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "uk": {
       "http": 404,
@@ -1267,8 +1267,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 462,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 679,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "nl": {
       "http": 404,
@@ -1276,8 +1276,8 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 801,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 575,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "fr": {
       "http": 0,
@@ -1285,9 +1285,9 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 112,
-      "error": "fetch https://rdap.afnic.fr/domain/dh-health-reanygmt376z.fr failed: fetch failed",
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 258,
+      "error": "fetch https://rdap.afnic.fr/domain/dh-health-5d8m84tyw8en.fr failed: fetch failed",
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "ch": {
       "http": 404,
@@ -1295,8 +1295,8 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 441,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 463,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "ru": {
       "http": 0,
@@ -1304,9 +1304,9 @@
       "ok": false,
       "directOk": false,
       "cfOk": null,
-      "ms": 393,
-      "error": "fetch https://rdap.tcinet.ru/domain/dh-health-gnne0qoktrb2.ru failed: fetch failed",
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 475,
+      "error": "fetch https://rdap.tcinet.ru/domain/dh-health-eie8l2rzchnt.ru failed: fetch failed",
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "so": {
       "http": 404,
@@ -1314,8 +1314,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 885,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 907,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "ly": {
       "http": 404,
@@ -1323,8 +1323,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 704,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 929,
+      "ts": "2026-12-22T11:10:39.096Z"
     },
     "pl": {
       "http": 404,
@@ -1332,8 +1332,8 @@
       "ok": true,
       "directOk": true,
       "cfOk": null,
-      "ms": 939,
-      "ts": "2026-12-21T11:38:02.225Z"
+      "ms": 630,
+      "ts": "2026-12-22T11:10:39.096Z"
     }
   }
 }
